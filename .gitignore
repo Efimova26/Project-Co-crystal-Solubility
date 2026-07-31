@@ -1,0 +1,50 @@
+# ── Данные: gold-датасет и сырые/промежуточные корпуса не публикуются ──
+data/
+*.csv
+*.parquet
+*.pkl
+*.npz
+!results/**.csv
+!docs/**/*.csv
+
+# ── Секреты: токены НЕ должны попадать в git ни при каких условиях ──
+.env
+*.env
+.cocryst_secrets
+**/.cocryst_secrets
+*token*
+*secret*
+*api_key*
+*.pem
+*.key
+
+# ── Ноутбуки: чекпоинты и вывод ячеек с потенциальными артефактами ──
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# ── Логи и результаты запусков SLURM ──
+slurm/logs/
+*.out
+*.err
+
+# ── Uni-Mol / веса моделей ──
+*.ckpt
+*.pt
+*.pth
+weights/
+
+# ── ОС / IDE ──
+.DS_Store
+.vscode/
+.idea/
